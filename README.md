@@ -4,11 +4,7 @@ Aplikasi skrining awal risiko stres mahasiswa (Rendah, Sedang, Tinggi) berbasis 
 
 > **Skrining awal, bukan diagnosis.** Untuk penilaian yang tepat, bicarakan dengan konselor atau psikolog.
 
-## Coba sekarang
-
-**https://pekacheck.streamlit.app**
-
-Pilih satu contoh di bagian atas, lalu klik **Lihat hasil skrining**. Jika aplikasi tertidur, klik tombol untuk membangunkannya dan tunggu sekitar satu menit.
+## Link app: **https://pekacheck.streamlit.app**
 
 ## Fitur
 
