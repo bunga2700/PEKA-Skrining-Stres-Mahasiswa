@@ -96,7 +96,8 @@ Peluang dari Decision Tree bersifat kasar dan berbobot kelas. Bacalah sebagai ke
 
 ## Sumber
 
-Dataset: Kaggle, "Kesehatan Mental Mahasiswa Gen-Z Indonesia 2026" (Luthfi Muth'athohirin, 2026, lisensi CC0).
+Dataset: Luthfi Muth'athohirin (2026). *Kesehatan Mental Mahasiswa Gen-Z Indonesia 2026*. Kaggle, lisensi CC0.
+https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-kesehatan-mental-gen-z-akademik-2026
 
 ## Cara membaca hasil
 
